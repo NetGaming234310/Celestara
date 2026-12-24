@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "celestara_deadworld",
+  "version": "${version}",
+  "name": "Celestara: Deadworld",
+  "description": "A standalone barren-world exploration dimension prototype for Celestara.",
+  "authors": ["NetGaming234310"],
+  "license": "All Rights Reserved",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.celestara.deadworld.DeadworldMod"]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
