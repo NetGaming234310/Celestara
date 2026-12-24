@@ -21,7 +21,8 @@
   "spawn_costs": {},
   "carvers": {
     "air": [
-      "celestara:surface_canyon"
+      "celestara:surface_canyon",
+      "celestara:subsurface_caves"
     ],
     "liquid": []
   },
