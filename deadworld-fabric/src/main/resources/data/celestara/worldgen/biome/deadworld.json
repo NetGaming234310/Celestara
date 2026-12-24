@@ -1,12 +1,12 @@
 {
-  "has_precipitation": true,
-  "temperature": 0.25,
-  "downfall": 0.85,
+  "has_precipitation": false,
+  "temperature": 0,
+  "downfall": 0,
   "effects": {
-    "fog_color": 7563350,
-    "sky_color": 8092282,
-    "water_color": 6118744,
-    "water_fog_color": 3356478
+    "fog_color": 6908265,
+    "sky_color": 6908265,
+    "water_color": 4342338,
+    "water_fog_color": 2631720
   },
   "spawners": {
     "monster": [],
@@ -24,6 +24,16 @@
     "liquid": []
   },
   "features": [
-    [], [], [], [], [], [], [], [], [], [], []
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    []
   ]
 }
