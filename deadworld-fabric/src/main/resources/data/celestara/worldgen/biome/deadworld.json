@@ -20,7 +20,9 @@
   },
   "spawn_costs": {},
   "carvers": {
-    "air": [],
+    "air": [
+      "celestara:surface_canyon"
+    ],
     "liquid": []
   },
   "features": [
