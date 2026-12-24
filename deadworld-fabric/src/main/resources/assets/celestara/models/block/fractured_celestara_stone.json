@@ -1,83 +1,9 @@
 {
-  "parent": "minecraft:block/block",
+  "parent": "minecraft:block/cube_bottom_top",
   "textures": {
-    "particle": "#atlas",
-    "atlas": "celestara:block/celestara_atlas"
-  },
-  "elements": [
-    {
-      "from": [
-        0,
-        0,
-        0
-      ],
-      "to": [
-        16,
-        16,
-        16
-      ],
-      "faces": {
-        "down": {
-          "texture": "#atlas",
-          "uv": [
-            0,
-            2,
-            2,
-            4
-          ],
-          "cullface": "down"
-        },
-        "up": {
-          "texture": "#atlas",
-          "uv": [
-            12,
-            0,
-            14,
-            2
-          ],
-          "cullface": "up"
-        },
-        "north": {
-          "texture": "#atlas",
-          "uv": [
-            14,
-            0,
-            16,
-            2
-          ],
-          "cullface": "north"
-        },
-        "south": {
-          "texture": "#atlas",
-          "uv": [
-            14,
-            0,
-            16,
-            2
-          ],
-          "cullface": "south"
-        },
-        "east": {
-          "texture": "#atlas",
-          "uv": [
-            14,
-            0,
-            16,
-            2
-          ],
-          "cullface": "east"
-        },
-        "west": {
-          "texture": "#atlas",
-          "uv": [
-            14,
-            0,
-            16,
-            2
-          ],
-          "cullface": "west"
-        }
-      }
-    }
-  ]
+    "top": "celestara:block/fractured_stone_top",
+    "side": "celestara:block/fractured_stone_side_a",
+    "bottom": "celestara:block/fractured_stone_bottom",
+    "particle": "celestara:block/fractured_stone_side_a"
+  }
 }

@@ -1,7 +1,14 @@
 {
   "variants": {
-    "": {
-      "model": "celestara:block/celestara_dust"
-    }
+    "": [
+      {
+        "model": "celestara:block/celestara_dust",
+        "weight": 1
+      },
+      {
+        "model": "celestara:block/celestara_dust_2",
+        "weight": 1
+      }
+    ]
   }
 }
