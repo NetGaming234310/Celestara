@@ -4,12 +4,8 @@
   "aquifers_enabled": false,
   "ore_veins_enabled": false,
   "legacy_random_source": false,
-  "default_block": {
-    "Name": "celestara:celestara_stone"
-  },
-  "default_fluid": {
-    "Name": "minecraft:air"
-  },
+  "default_block": { "Name": "celestara:celestara_stone" },
+  "default_fluid": { "Name": "minecraft:air" },
   "noise": {
     "min_y": -64,
     "height": 512,
@@ -25,45 +21,45 @@
     "vegetation": 0,
     "continents": "minecraft:overworld/continents",
     "erosion": "minecraft:overworld/erosion",
-    "depth": "minecraft:overworld_amplified/depth",
+    "depth": "minecraft:overworld/depth",
     "ridges": "minecraft:overworld/ridges",
-    "initial_density_without_jaggedness": "minecraft:overworld_amplified/initial_density_without_jaggedness",
+    "initial_density_without_jaggedness": "minecraft:overworld/initial_density_without_jaggedness",
     "final_density": {
       "type": "minecraft:add",
-      "argument1": {
-        "type": "minecraft:add",
-        "argument1": "minecraft:overworld_amplified/final_density",
-        "argument2": {
-          "type": "minecraft:mul",
-          "argument1": 1.35,
-          "argument2": {
-            "type": "minecraft:noise",
-            "noise": "celestara:crater_ridges",
-            "xz_scale": 0.0025,
-            "y_scale": 0
-          }
-        }
-      },
+      "argument1": "minecraft:overworld/final_density",
       "argument2": {
         "type": "minecraft:add",
         "argument1": {
           "type": "minecraft:mul",
-          "argument1": 1.75,
+          "argument1": 1.25,
           "argument2": {
             "type": "minecraft:noise",
             "noise": "celestara:basin_ridges",
-            "xz_scale": 0.0011,
+            "xz_scale": 0.00085,
             "y_scale": 0
           }
         },
         "argument2": {
-          "type": "minecraft:mul",
-          "argument1": 0.55,
+          "type": "minecraft:add",
+          "argument1": {
+            "type": "minecraft:mul",
+            "argument1": 0.85,
+            "argument2": {
+              "type": "minecraft:noise",
+              "noise": "celestara:crater_ridges",
+              "xz_scale": 0.0018,
+              "y_scale": 0
+            }
+          },
           "argument2": {
-            "type": "minecraft:noise",
-            "noise": "celestara:mountain_detail",
-            "xz_scale": 0.0042,
-            "y_scale": 0
+            "type": "minecraft:mul",
+            "argument1": 0.32,
+            "argument2": {
+              "type": "minecraft:noise",
+              "noise": "celestara:mountain_detail",
+              "xz_scale": 0.0038,
+              "y_scale": 0
+            }
           }
         }
       }
@@ -81,18 +77,12 @@
         "if_true": {
           "type": "minecraft:vertical_gradient",
           "random_name": "minecraft:bedrock_floor",
-          "true_at_and_below": {
-            "above_bottom": 0
-          },
-          "false_at_and_above": {
-            "above_bottom": 5
-          }
+          "true_at_and_below": { "above_bottom": 0 },
+          "false_at_and_above": { "above_bottom": 5 }
         },
         "then_run": {
           "type": "minecraft:block",
-          "result_state": {
-            "Name": "minecraft:bedrock"
-          }
+          "result_state": { "Name": "minecraft:bedrock" }
         }
       },
       {
@@ -112,21 +102,30 @@
               "if_true": {
                 "type": "minecraft:noise_threshold",
                 "noise": "minecraft:surface",
-                "min_threshold": 0.18,
+                "min_threshold": 0.12,
                 "max_threshold": 1.7976931348623157e+308
               },
               "then_run": {
                 "type": "minecraft:block",
-                "result_state": {
-                  "Name": "celestara:celestara_dust"
-                }
+                "result_state": { "Name": "celestara:celestara_dust" }
+              }
+            },
+            {
+              "type": "minecraft:condition",
+              "if_true": {
+                "type": "minecraft:noise_threshold",
+                "noise": "celestara:mountain_detail",
+                "min_threshold": 0.48,
+                "max_threshold": 1.7976931348623157e+308
+              },
+              "then_run": {
+                "type": "minecraft:block",
+                "result_state": { "Name": "celestara:fractured_celestara_stone" }
               }
             },
             {
               "type": "minecraft:block",
-              "result_state": {
-                "Name": "celestara:celestara_stone"
-              }
+              "result_state": { "Name": "celestara:celestara_stone" }
             }
           ]
         }
