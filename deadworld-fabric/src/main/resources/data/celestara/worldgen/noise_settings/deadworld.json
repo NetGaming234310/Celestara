@@ -5,7 +5,7 @@
   "ore_veins_enabled": false,
   "legacy_random_source": false,
   "default_block": {
-    "Name": "minecraft:tuff"
+    "Name": "celestara:celestara_stone"
   },
   "default_fluid": {
     "Name": "minecraft:air"
@@ -118,14 +118,14 @@
               "then_run": {
                 "type": "minecraft:block",
                 "result_state": {
-                  "Name": "minecraft:gravel"
+                  "Name": "celestara:celestara_dust"
                 }
               }
             },
             {
               "type": "minecraft:block",
               "result_state": {
-                "Name": "minecraft:tuff"
+                "Name": "celestara:celestara_stone"
               }
             }
           ]
