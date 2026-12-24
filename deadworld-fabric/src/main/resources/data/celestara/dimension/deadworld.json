@@ -1,0 +1,11 @@
+{
+  "type": "celestara:deadworld",
+  "generator": {
+    "type": "minecraft:noise",
+    "settings": "celestara:deadworld",
+    "biome_source": {
+      "type": "minecraft:fixed",
+      "biome": "celestara:deadworld"
+    }
+  }
+}

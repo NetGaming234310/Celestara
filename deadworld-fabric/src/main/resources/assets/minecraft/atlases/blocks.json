@@ -1,0 +1,208 @@
+{
+  "sources": [
+    {
+      "type": "minecraft:unstitch",
+      "resource": "celestara:block/celestara_atlas",
+      "divisor_x": 7,
+      "divisor_y": 4,
+      "regions": [
+        {
+          "sprite": "celestara:block/celestara_stone_top",
+          "x": 0,
+          "y": 0,
+          "width": 1,
+          "height": 1
+        },
+        {
+          "sprite": "celestara:block/celestara_stone_side_a",
+          "x": 1,
+          "y": 0,
+          "width": 1,
+          "height": 1
+        },
+        {
+          "sprite": "celestara:block/celestara_stone_bottom",
+          "x": 2,
+          "y": 0,
+          "width": 1,
+          "height": 1
+        },
+        {
+          "sprite": "celestara:block/celestara_stone_top_b",
+          "x": 3,
+          "y": 0,
+          "width": 1,
+          "height": 1
+        },
+        {
+          "sprite": "celestara:block/celestara_stone_side_b",
+          "x": 4,
+          "y": 0,
+          "width": 1,
+          "height": 1
+        },
+        {
+          "sprite": "celestara:block/celestara_stone_top_c",
+          "x": 5,
+          "y": 0,
+          "width": 1,
+          "height": 1
+        },
+        {
+          "sprite": "celestara:block/celestara_stone_side_c",
+          "x": 6,
+          "y": 0,
+          "width": 1,
+          "height": 1
+        },
+        {
+          "sprite": "celestara:block/celestara_stone_top_d",
+          "x": 0,
+          "y": 1,
+          "width": 1,
+          "height": 1
+        },
+        {
+          "sprite": "celestara:block/celestara_stone_side_d",
+          "x": 1,
+          "y": 1,
+          "width": 1,
+          "height": 1
+        },
+        {
+          "sprite": "celestara:block/celestara_dust_top",
+          "x": 2,
+          "y": 1,
+          "width": 1,
+          "height": 1
+        },
+        {
+          "sprite": "celestara:block/celestara_dust_side",
+          "x": 3,
+          "y": 1,
+          "width": 1,
+          "height": 1
+        },
+        {
+          "sprite": "celestara:block/celestara_dust_bottom",
+          "x": 4,
+          "y": 1,
+          "width": 1,
+          "height": 1
+        },
+        {
+          "sprite": "celestara:block/celestara_dust_side_b",
+          "x": 5,
+          "y": 1,
+          "width": 1,
+          "height": 1
+        },
+        {
+          "sprite": "celestara:block/fractured_stone_top",
+          "x": 6,
+          "y": 1,
+          "width": 1,
+          "height": 1
+        },
+        {
+          "sprite": "celestara:block/fractured_stone_side_a",
+          "x": 0,
+          "y": 2,
+          "width": 1,
+          "height": 1
+        },
+        {
+          "sprite": "celestara:block/fractured_stone_side_b",
+          "x": 1,
+          "y": 2,
+          "width": 1,
+          "height": 1
+        },
+        {
+          "sprite": "celestara:block/fractured_stone_bottom",
+          "x": 2,
+          "y": 2,
+          "width": 1,
+          "height": 1
+        },
+        {
+          "sprite": "celestara:block/volcanic_basalt_top",
+          "x": 3,
+          "y": 2,
+          "width": 1,
+          "height": 1
+        },
+        {
+          "sprite": "celestara:block/volcanic_basalt_side",
+          "x": 4,
+          "y": 2,
+          "width": 1,
+          "height": 1
+        },
+        {
+          "sprite": "celestara:block/sediment_top",
+          "x": 5,
+          "y": 2,
+          "width": 1,
+          "height": 1
+        },
+        {
+          "sprite": "celestara:block/sediment_side_a",
+          "x": 6,
+          "y": 2,
+          "width": 1,
+          "height": 1
+        },
+        {
+          "sprite": "celestara:block/sediment_side_b",
+          "x": 0,
+          "y": 3,
+          "width": 1,
+          "height": 1
+        },
+        {
+          "sprite": "celestara:block/iron_oxide_mineral_vein",
+          "x": 1,
+          "y": 3,
+          "width": 1,
+          "height": 1
+        },
+        {
+          "sprite": "celestara:block/silica_glass",
+          "x": 2,
+          "y": 3,
+          "width": 1,
+          "height": 1
+        },
+        {
+          "sprite": "celestara:block/oil_stained_rock",
+          "x": 3,
+          "y": 3,
+          "width": 1,
+          "height": 1
+        },
+        {
+          "sprite": "celestara:block/cavern_growth",
+          "x": 4,
+          "y": 3,
+          "width": 1,
+          "height": 1
+        },
+        {
+          "sprite": "celestara:block/sediment_ironstone",
+          "x": 5,
+          "y": 3,
+          "width": 1,
+          "height": 1
+        },
+        {
+          "sprite": "celestara:block/weathered_rock",
+          "x": 6,
+          "y": 3,
+          "width": 1,
+          "height": 1
+        }
+      ]
+    }
+  ]
+}
