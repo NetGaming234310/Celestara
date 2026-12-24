@@ -1,44 +1,38 @@
 {
   "type": "minecraft:canyon",
   "config": {
-    "probability": 0.028,
+    "probability": 0.045,
     "y": {
       "type": "minecraft:uniform",
-      "min_inclusive": {
-        "absolute": 18
-      },
-      "max_inclusive": {
-        "absolute": 220
-      }
+      "min_inclusive": { "absolute": 20 },
+      "max_inclusive": { "absolute": 150 }
     },
     "vertical_rotation": {
       "type": "minecraft:uniform",
-      "min_inclusive": -0.035,
-      "max_exclusive": 0.035
+      "min_inclusive": -0.045,
+      "max_exclusive": 0.045
     },
-    "lava_level": {
-      "above_bottom": 0
-    },
-    "replaceable": "#minecraft:overworld_carver_replaceables",
+    "lava_level": { "above_bottom": 0 },
+    "replaceable": "#celestara:carver_replaceables",
     "shape": {
       "distance_factor": {
         "type": "minecraft:uniform",
-        "min_inclusive": 1,
-        "max_exclusive": 1.7
+        "min_inclusive": 1.0,
+        "max_exclusive": 1.75
       },
       "thickness": {
         "type": "minecraft:uniform",
-        "min_inclusive": 3.5,
-        "max_exclusive": 8.5
+        "min_inclusive": 4.5,
+        "max_exclusive": 11.0
       },
       "width_smoothness": 3,
       "horizontal_radius_factor": {
         "type": "minecraft:uniform",
-        "min_inclusive": 0.85,
-        "max_exclusive": 1.55
+        "min_inclusive": 0.9,
+        "max_exclusive": 1.65
       },
-      "vertical_radius_default_factor": 2.8,
-      "vertical_radius_center_factor": 3.2
+      "vertical_radius_default_factor": 3.1,
+      "vertical_radius_center_factor": 3.6
     }
   }
 }
