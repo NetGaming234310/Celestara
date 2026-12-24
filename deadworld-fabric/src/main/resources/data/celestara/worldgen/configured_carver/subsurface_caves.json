@@ -1,0 +1,39 @@
+{
+  "type": "minecraft:cave",
+  "config": {
+    "probability": 0.075,
+    "y": {
+      "type": "minecraft:uniform",
+      "min_inclusive": {
+        "above_bottom": 20
+      },
+      "max_inclusive": {
+        "absolute": 105
+      }
+    },
+    "yScale": {
+      "type": "minecraft:uniform",
+      "min_inclusive": 0.45,
+      "max_exclusive": 1.15
+    },
+    "lava_level": {
+      "above_bottom": 0
+    },
+    "replaceable": "#celestara:carver_replaceables",
+    "horizontal_radius_multiplier": {
+      "type": "minecraft:uniform",
+      "min_inclusive": 0.9,
+      "max_exclusive": 1.8
+    },
+    "vertical_radius_multiplier": {
+      "type": "minecraft:uniform",
+      "min_inclusive": 0.75,
+      "max_exclusive": 1.45
+    },
+    "floor_level": {
+      "type": "minecraft:uniform",
+      "min_inclusive": -0.9,
+      "max_exclusive": -0.25
+    }
+  }
+}
