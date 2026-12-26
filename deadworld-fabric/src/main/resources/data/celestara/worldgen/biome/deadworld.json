@@ -22,7 +22,8 @@
   "carvers": {
     "air": [
       "celestara:surface_canyon",
-      "celestara:subsurface_caves"
+      "celestara:subsurface_caves",
+      "celestara:deep_caves"
     ],
     "liquid": []
   },
