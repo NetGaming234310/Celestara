@@ -1,0 +1,9 @@
+{
+  "parent": "minecraft:block/cube_bottom_top",
+  "textures": {
+    "top": "celestara:block/celestara_stone_top_c",
+    "side": "celestara:block/celestara_stone_side_c",
+    "bottom": "celestara:block/celestara_stone_bottom",
+    "particle": "celestara:block/celestara_stone_side_c"
+  }
+}

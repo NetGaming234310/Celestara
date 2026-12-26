@@ -1,0 +1,49 @@
+{
+  "type": "minecraft:canyon",
+  "config": {
+    "probability": 0.002,
+    "y": {
+      "type": "minecraft:uniform",
+      "min_inclusive": {
+        "absolute": 20
+      },
+      "max_inclusive": {
+        "absolute": 150
+      }
+    },
+    "yScale": {
+      "type": "minecraft:uniform",
+      "min_inclusive": 0.65,
+      "max_exclusive": 0.9
+    },
+    "vertical_rotation": {
+      "type": "minecraft:uniform",
+      "min_inclusive": -0.035,
+      "max_exclusive": 0.035
+    },
+    "lava_level": {
+      "above_bottom": 0
+    },
+    "replaceable": "#celestara:carver_replaceables",
+    "shape": {
+      "distance_factor": {
+        "type": "minecraft:uniform",
+        "min_inclusive": 1.1,
+        "max_exclusive": 1.45
+      },
+      "thickness": {
+        "type": "minecraft:uniform",
+        "min_inclusive": 3.5,
+        "max_exclusive": 7
+      },
+      "width_smoothness": 5,
+      "horizontal_radius_factor": {
+        "type": "minecraft:uniform",
+        "min_inclusive": 0.9,
+        "max_exclusive": 1.5
+      },
+      "vertical_radius_default_factor": 3,
+      "vertical_radius_center_factor": 3.4
+    }
+  }
+}
